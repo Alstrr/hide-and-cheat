@@ -3,42 +3,516 @@
 [ext_resource type="Script" uid="uid://cu51m54r0u2bf" path="res://guest_1.gd" id="1_34v03"]
 [ext_resource type="Script" uid="uid://bb5lpnyipuupq" path="res://casino.gd" id="1_ankvb"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b3hot"]
+bg_color = Color(0.09019608, 0.41960785, 0.3137255, 1)
+border_width_left = 12
+border_width_top = 12
+border_width_right = 12
+border_width_bottom = 12
+border_color = Color(0.32397592, 0.22352758, 0.1507299, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8n27p"]
+bg_color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ecdr"]
+bg_color = Color(0.23208523, 0.27727878, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.84705883, 0.7176471, 0.41568628, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4kydk"]
+bg_color = Color(0.84705883, 0.7176471, 0.41568628, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.84705883, 0.7176471, 0.41568628, 1)
+corner_radius_top_left = 11
+corner_radius_top_right = 11
+corner_radius_bottom_right = 11
+corner_radius_bottom_left = 11
+
 [node name="casino" type="Node2D" unique_id=1201667574]
 script = ExtResource("1_ankvb")
 
 [node name="background" type="ColorRect" parent="." unique_id=403471846]
 offset_right = 1152.0
 offset_bottom = 648.0
-color = Color(0, 0.3741788, 0.3141249, 1)
+color = Color(0.10415239, 0.16210216, 0.2095325, 1)
 
-[node name="table" type="ColorRect" parent="." unique_id=807746307]
+[node name="table" type="Panel" parent="." unique_id=1248824607]
 offset_left = 300.0
 offset_top = 220.0
-offset_right = 850.0
+offset_right = 940.0
 offset_bottom = 470.0
-color = Color(6.3532593e-06, 0.8803902, 0.7516964, 1)
+theme_override_styles/panel = SubResource("StyleBoxFlat_b3hot")
+
+[node name="Card1" type="Panel" parent="table" unique_id=1352909752]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 75.0
+offset_right = 280.0
+offset_bottom = 160.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8n27p")
+
+[node name="CardText" type="Label" parent="table/Card1" unique_id=1712537055]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 2.0
+offset_right = 46.0
+offset_bottom = 51.0
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 18
+text = "A"
+
+[node name="CardTextBottom" type="Label" parent="table/Card1" unique_id=940430298]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 81.0
+offset_right = 94.0
+offset_bottom = 130.0
+rotation = 3.1415927
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 18
+text = "A"
+
+[node name="Suit" type="Label" parent="table/Card1" unique_id=1071063236]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 60.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 25
+text = "♥︎"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card2" type="Panel" parent="table" unique_id=1587764076]
+layout_mode = 0
+offset_left = 290.0
+offset_top = 75.0
+offset_right = 350.0
+offset_bottom = 160.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8n27p")
+
+[node name="CardText" type="Label" parent="table/Card2" unique_id=1664396134]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 2.0
+offset_right = 46.0
+offset_bottom = 51.0
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 18
+text = "K"
+
+[node name="CardTextBottom" type="Label" parent="table/Card2" unique_id=392738295]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 81.0
+offset_right = 94.0
+offset_bottom = 130.0
+rotation = 3.1415927
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 18
+text = "K"
+
+[node name="Suit" type="Label" parent="table/Card2" unique_id=1222696167]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 60.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 25
+text = "♥︎"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card3" type="Panel" parent="table" unique_id=1022231687]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 75.0
+offset_right = 420.0
+offset_bottom = 160.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8n27p")
+
+[node name="CardText" type="Label" parent="table/Card3" unique_id=302210949]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 2.0
+offset_right = 46.0
+offset_bottom = 51.0
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 18
+text = "Q"
+
+[node name="CardTextBottom" type="Label" parent="table/Card3" unique_id=298867237]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 81.0
+offset_right = 94.0
+offset_bottom = 130.0
+rotation = 3.1415927
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 18
+text = "Q"
+
+[node name="Suit" type="Label" parent="table/Card3" unique_id=107573352]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 60.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(0.72156864, 0.19607843, 0.25882354, 1)
+theme_override_font_sizes/font_size = 25
+text = "♥︎"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Chip1" type="Panel" parent="table" unique_id=1188966159]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 120.0
+offset_right = 506.0
+offset_bottom = 156.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8ecdr")
+
+[node name="Stripes" type="Control" parent="table/Chip1" unique_id=1349725172]
+anchors_preset = 0
+offset_right = 36.0
+offset_bottom = 36.0
+pivot_offset = Vector2(18, 18)
+
+[node name="StripeTop" type="ColorRect" parent="table/Chip1/Stripes" unique_id=1389745619]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 1.0
+offset_right = 21.0
+offset_bottom = 8.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeBottom" type="ColorRect" parent="table/Chip1/Stripes" unique_id=1910227309]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 28.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeRight" type="ColorRect" parent="table/Chip1/Stripes" unique_id=1917886789]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 15.0
+offset_right = 35.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeLeft" type="ColorRect" parent="table/Chip1/Stripes" unique_id=207950830]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 15.0
+offset_right = 8.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="Stripes2" type="Control" parent="table/Chip1" unique_id=1190456638]
+anchors_preset = 0
+offset_right = 36.0
+offset_bottom = 36.0
+rotation = 0.7853982
+pivot_offset = Vector2(18, 18)
+
+[node name="StripeTop" type="ColorRect" parent="table/Chip1/Stripes2" unique_id=1303787202]
+layout_mode = 0
+offset_left = 15.171554
+offset_top = -0.3847581
+offset_right = 20.171555
+offset_bottom = 6.615242
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeBottom" type="ColorRect" parent="table/Chip1/Stripes2" unique_id=856236425]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 28.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeRight" type="ColorRect" parent="table/Chip1/Stripes2" unique_id=1397342587]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 15.0
+offset_right = 35.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeLeft" type="ColorRect" parent="table/Chip1/Stripes2" unique_id=1777490781]
+layout_mode = 0
+offset_left = -0.38480127
+offset_top = 15.171576
+offset_right = 6.6151986
+offset_bottom = 20.171577
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="ValueLabel" type="Label" parent="table/Chip1" unique_id=2098155106]
+layout_mode = 0
+offset_right = 36.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+theme_override_font_sizes/font_size = 9
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InnerRing" type="Panel" parent="table/Chip1" unique_id=1997214525]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 29.0
+offset_bottom = 29.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4kydk")
+
+[node name="Chip2" type="Panel" parent="table" unique_id=1497636268]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 115.0
+offset_right = 506.0
+offset_bottom = 151.0
+rotation = 0.26703537
+theme_override_styles/panel = SubResource("StyleBoxFlat_8ecdr")
+
+[node name="Stripes" type="Control" parent="table/Chip2" unique_id=1655752862]
+anchors_preset = 0
+offset_right = 36.0
+offset_bottom = 36.0
+pivot_offset = Vector2(18, 18)
+
+[node name="StripeTop" type="ColorRect" parent="table/Chip2/Stripes" unique_id=843271614]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 1.0
+offset_right = 21.0
+offset_bottom = 8.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeBottom" type="ColorRect" parent="table/Chip2/Stripes" unique_id=2127918742]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 28.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeRight" type="ColorRect" parent="table/Chip2/Stripes" unique_id=1341126402]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 15.0
+offset_right = 35.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeLeft" type="ColorRect" parent="table/Chip2/Stripes" unique_id=424166023]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 15.0
+offset_right = 8.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="Stripes2" type="Control" parent="table/Chip2" unique_id=2036156447]
+anchors_preset = 0
+offset_right = 36.0
+offset_bottom = 36.0
+rotation = 0.7853982
+pivot_offset = Vector2(18, 18)
+
+[node name="StripeTop" type="ColorRect" parent="table/Chip2/Stripes2" unique_id=137777286]
+layout_mode = 0
+offset_left = 15.171554
+offset_top = -0.3847581
+offset_right = 20.171555
+offset_bottom = 6.615242
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeBottom" type="ColorRect" parent="table/Chip2/Stripes2" unique_id=412234179]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 28.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeRight" type="ColorRect" parent="table/Chip2/Stripes2" unique_id=690182164]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 15.0
+offset_right = 35.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeLeft" type="ColorRect" parent="table/Chip2/Stripes2" unique_id=581141053]
+layout_mode = 0
+offset_left = -0.38480127
+offset_top = 15.171576
+offset_right = 6.6151986
+offset_bottom = 20.171577
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="ValueLabel" type="Label" parent="table/Chip2" unique_id=571213774]
+layout_mode = 0
+offset_right = 36.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+theme_override_font_sizes/font_size = 9
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InnerRing" type="Panel" parent="table/Chip2" unique_id=416759374]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 29.0
+offset_bottom = 29.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4kydk")
+
+[node name="Chip3" type="Panel" parent="table" unique_id=400553999]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 110.0
+offset_right = 506.0
+offset_bottom = 146.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8ecdr")
+
+[node name="Stripes" type="Control" parent="table/Chip3" unique_id=2118356188]
+anchors_preset = 0
+offset_right = 36.0
+offset_bottom = 36.0
+pivot_offset = Vector2(18, 18)
+
+[node name="StripeTop" type="ColorRect" parent="table/Chip3/Stripes" unique_id=1208981004]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 1.0
+offset_right = 21.0
+offset_bottom = 8.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeBottom" type="ColorRect" parent="table/Chip3/Stripes" unique_id=1637295901]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 28.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeRight" type="ColorRect" parent="table/Chip3/Stripes" unique_id=913321231]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 15.0
+offset_right = 35.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeLeft" type="ColorRect" parent="table/Chip3/Stripes" unique_id=1291816988]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 15.0
+offset_right = 8.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="Stripes2" type="Control" parent="table/Chip3" unique_id=1094441321]
+anchors_preset = 0
+offset_right = 36.0
+offset_bottom = 36.0
+rotation = 0.7853982
+pivot_offset = Vector2(18, 18)
+
+[node name="StripeTop" type="ColorRect" parent="table/Chip3/Stripes2" unique_id=1396826409]
+layout_mode = 0
+offset_left = 15.171554
+offset_top = -0.3847581
+offset_right = 20.171555
+offset_bottom = 6.615242
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeBottom" type="ColorRect" parent="table/Chip3/Stripes2" unique_id=1598836864]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 28.0
+offset_right = 20.0
+offset_bottom = 35.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeRight" type="ColorRect" parent="table/Chip3/Stripes2" unique_id=1460008367]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 15.0
+offset_right = 35.0
+offset_bottom = 20.0
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="StripeLeft" type="ColorRect" parent="table/Chip3/Stripes2" unique_id=47894975]
+layout_mode = 0
+offset_left = -0.38480127
+offset_top = 15.171576
+offset_right = 6.6151986
+offset_bottom = 20.171577
+color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+
+[node name="ValueLabel" type="Label" parent="table/Chip3" unique_id=722778830]
+layout_mode = 0
+offset_right = 36.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.9607843, 0.9411765, 0.9019608, 1)
+theme_override_font_sizes/font_size = 9
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InnerRing" type="Panel" parent="table/Chip3" unique_id=273676979]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 29.0
+offset_bottom = 29.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4kydk")
 
 [node name="guest1" type="Button" parent="." unique_id=1176591598]
-offset_left = 334.0
+offset_left = 300.0
 offset_top = 150.0
-offset_right = 474.0
-offset_bottom = 200.0
+offset_right = 500.0
+offset_bottom = 210.0
 text = "Посетитель 1"
 script = ExtResource("1_34v03")
 
 [node name="guest2" type="Button" parent="." unique_id=294869284]
-offset_left = 660.0
+offset_left = 520.0
 offset_top = 150.0
-offset_right = 800.0
-offset_bottom = 200.0
+offset_right = 720.0
+offset_bottom = 210.0
 text = "Посетитель 2"
 script = ExtResource("1_34v03")
 
 [node name="guest3" type="Button" parent="." unique_id=1454772814]
-offset_left = 503.0
-offset_top = 508.0
-offset_right = 643.0
-offset_bottom = 558.0
+offset_left = 740.0
+offset_top = 150.0
+offset_right = 940.0
+offset_bottom = 210.0
 text = "Посетитель 3"
 script = ExtResource("1_34v03")
 
@@ -58,12 +532,22 @@ text = "Новый раунд"
 
 [node name="RulesLabel" type="Label" parent="." unique_id=887687487]
 offset_left = 40.0
-offset_top = 481.0
-offset_right = 579.0
-offset_bottom = 634.0
+offset_top = 490.0
+offset_right = 1110.0
+offset_bottom = 640.0
 text = "Найди шулеров
-Через 2 секунды посетитель может начать возиться с рукавом.
-Шулеры делают это чаще, но так ведут себя и честные игроки.
-Нажми на подозреваемого, чтобы обвинить его.
-Верное обвинение: +100 очков. Ошибка: −50.
-«Новый раунд» сбрасывает очки и создаёт новых посетителей."
+Подожди 2 секунды и наблюдай за поведением посетителей.
+Возится с рукавом? Это подозрительно, но не доказывает вину.
+Нажми на посетителя, чтобы обвинить: шулер +100, честный −150.
+«Новый раунд» сбрасывает очки. Можно никого не обвинять."
+
+[node name="TitleLabel" type="Label" parent="." unique_id=242779964]
+offset_left = 300.0
+offset_top = 31.0
+offset_right = 940.0
+offset_bottom = 81.0
+theme_override_colors/font_color = Color(0.8746386, 0.28913543, 0.34668902, 1)
+theme_override_font_sizes/font_size = 30
+text = "Hide & Cheat"
+horizontal_alignment = 1
+vertical_alignment = 1

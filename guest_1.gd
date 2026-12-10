@@ -15,10 +15,12 @@ func _ready():
 func check_guest():
 	if is_cheater:
 		text = "Шулер!"
+		add_theme_color_override("font_disabled_color", Color("#72D6A0"))
 		get_parent().add_score(100)
 	else:
 		text = "Играет честно"
-		get_parent().add_score(-50)
+		add_theme_color_override("font_disabled_color", Color("#EF8791"))
+		get_parent().add_score(-150)
 	disabled = true
 
 var is_cheater = 0
