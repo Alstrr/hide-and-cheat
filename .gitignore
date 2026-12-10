@@ -1,0 +1,19 @@
+# Godot editor cache
+/.godot/
+
+# Local export settings and build output
+/export_presets.cfg
+/export_credentials.cfg
+/.export/
+/export/
+/exports/
+/build/
+/dist/
+*.pck
+*.zip
+*.exe
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.wasm
