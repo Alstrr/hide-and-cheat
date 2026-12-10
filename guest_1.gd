@@ -4,8 +4,13 @@ func _ready():
 	is_cheater = randf() < 0.5
 	pressed.connect(check_guest)
 	await get_tree().create_timer(2.0).timeout
-	if is_cheater and not disabled:
-		text = "Прячет карту!"
+
+	var suspicion_chance = 0.2
+	if is_cheater:
+		suspicion_chance = 0.8
+
+	if randf() < suspicion_chance and not disabled:
+		text = "Возится с рукавом..."
 
 func check_guest():
 	if is_cheater:
